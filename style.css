@@ -5,8 +5,8 @@
 	--bg-surface: #fffcf6;
 
 	--text-primary: #1a1410;
-	--text-secondary: #998a78;
-	--text-muted: #b6ada3;
+	--text-secondary: #7e7060;
+	--text-muted: #cfc5b9;
 
 	--font-body: 'Inter', sans-serif;
 	--font-display: 'Shippori Mincho', serif;
@@ -121,7 +121,8 @@ button {
 }
 
 .form-container {
-	min-width: 400px;
+	width: 100%;
+	max-width: 400px;
 }
 
 .form-view {
@@ -206,30 +207,22 @@ form {
 
 /* Divider */
 .divider {
-	text-align: center;
-	font-size: 0.8rem;
-	color: var(--text-muted);
-	position: relative;
+	display: flex;
+	align-items: center;
+	gap: 1rem;
 }
 
-.divider::before {
-	content: '';
-	position: absolute;
-	width: 140px;
+.divider-line {
+	flex: 1;
 	height: 1px;
-	background: var(--border);
-	left: 0;
-	top: 50%;
+	background-color: var(--border);
 }
 
-.divider::after {
-	content: '';
-	position: absolute;
-	width: 140px;
-	height: 1px;
-	background: var(--border);
-	right: 0;
-	top: 50%;
+.divider-text {
+	font-size: 0.7rem;
+	color: var(--text-secondary);
+	letter-spacing: 0.08em;
+	margin-bottom: 1rem;
 }
 
 .form-row {

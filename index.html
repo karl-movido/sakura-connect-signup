@@ -20,13 +20,13 @@
 					</div>
 				</div>
 				<div class="form-panel">
-					<div class="form-container">
+					<div class="form-container" id="form-container">
 						<div class="auth-tabs">
-							<button class="tab-btn active">Sign In</button>
-							<button class="tab-btn">Register</button>
+							<button class="tab-btn active" data-tab="sign-in">Sign In</button>
+							<button class="tab-btn" data-tab="register">Register</button>
 						</div>
 
-						<div class="form-view">
+						<div class="form-view active" data-view="sign-in">
 							<div class="form-header">
 								<h2 class="form-header-title">Welcome back.</h2>
 								<p class="form-header-sub">Continue your journey and reconnect with the community.</p>
@@ -291,7 +291,7 @@
 										Microsoft
 									</button>
 								</div>
-								<div class="divider">or with email</div>
+								<div class="divider"><div class="divider-line"></div><span class="divider-text">or with email</span><div class="divider-line"></div></div>
 								<div class="form-field">
 									<label for="email" class="form-label">Email</label>
 									<input
@@ -322,7 +322,7 @@
 								<p class="form-footer">New here? <a href="" class="label-link">Create an account &rightarrow;</a></p>
 							</form>
 						</div>
-						<div class="form-view active">
+						<div class="form-view" data-view="register">
 							<div class="form-header">
 								<h2 class="form-header-title">Begin.</h2>
 								<p class="form-header-sub">Join a community inspired by Japanese culture, language, and traditions.</p>
@@ -587,7 +587,7 @@
 										Microsoft
 									</button>
 								</div>
-								<div class="divider">or fill in your details</div>
+								<div class="divider"><div class="divider-line"></div><span class="divider-text">or fill in your details</span><div class="divider-line"></div></div>
 								<div class="form-row">
 									<div class="form-field">
 										<label for="first_name" class="form-label">First Name</label>
@@ -676,5 +676,7 @@
 				</div>
 			</div>
 		</main>
+
+		<script src="script.js"></script>
 	</body>
 </html>
