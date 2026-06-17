@@ -3,15 +3,13 @@
 	<head>
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="style.css" />
 		<title>Sign Up - Sakura Connect</title>
 	</head>
 	<body>
 		<main>
 			<div class="container">
 				<div class="panel">
-					<div class="panel-background">
-						<img src="sebastian-dugudae-Qsfbl-9YzIQ-unsplash.jpg" alt="Japan" />
-					</div>
 					<div class="logo">
 						<div class="logo-icon">和</div>
 						<div class="logo-name">Sakura Connect</div>
@@ -24,16 +22,16 @@
 				<div class="form-panel">
 					<div class="form-container">
 						<div class="auth-tabs">
-							<button class="tab-btn">Sign In</button>
+							<button class="tab-btn active">Sign In</button>
 							<button class="tab-btn">Register</button>
 						</div>
 
-						<div class="form-view active">
+						<div class="form-view">
 							<div class="form-header">
 								<h2 class="form-header-title">Welcome back.</h2>
 								<p class="form-header-sub">Continue your journey and reconnect with the community.</p>
 							</div>
-							<form method="POST" class="login">
+							<form method="POST" class=form-login">
 								<div class="social-row">
 									<button class="social-btn">
 										<svg
@@ -320,7 +318,7 @@
 										required
 									/>
 								</div>
-								<button type="submit" class="btn-primary">Sign In</button>
+								<button type="submit" class="btn-primary">Sign In <span>&rightarrow;</span></button>
 								<p class="form-footer">New here? <a href="" class="label-link">Create an account &rightarrow;</a></p>
 							</form>
 						</div>
@@ -329,7 +327,7 @@
 								<h2 class="form-header-title">Begin.</h2>
 								<p class="form-header-sub">Join a community inspired by Japanese culture, language, and traditions.</p>
 							</div>
-							<form method="POST" class="register">
+							<form method="POST" class="form-register">
 								<div class="social-row">
 									<button class="social-btn">
 										<svg
@@ -571,7 +569,6 @@
 												/>
 											</g>
 										</svg>
-
 										Google
 									</button>
 									<button class="social-btn">
@@ -590,7 +587,7 @@
 										Microsoft
 									</button>
 								</div>
-								<div class="divider">or with email</div>
+								<div class="divider">or fill in your details</div>
 								<div class="form-row">
 									<div class="form-field">
 										<label for="first_name" class="form-label">First Name</label>
@@ -604,7 +601,7 @@
 										/>
 									</div>
 									<div class="form-field">
-										<label for="last_name" class="form-label">First Name</label>
+										<label for="last_name" class="form-label">Last Name</label>
 										<input
 											type="text"
 											class="form-input"
@@ -672,7 +669,7 @@
 									>
 								</div>
 								<button type="submit" class="btn-primary">Create Account &rightarrow;</button>
-								<p class="form-footer">New here? <a href="" class="label-link">Create an account &rightarrow;</a></p>
+								<p class="form-footer">Already have an account? <a href="" class="label-link">Sign in &rightarrow;</a></p>
 							</form>
 						</div>
 					</div>
