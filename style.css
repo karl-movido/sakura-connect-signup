@@ -16,6 +16,9 @@
 
 	--border: #c8b89a;
 	--border-focus: #a72608;
+
+	--success: #4a7c59;
+	--error: #b5352a;
 }
 
 * {
@@ -57,7 +60,8 @@ button {
 /* LEFT PANEL */
 .panel {
 	height: 100vh;
-	background: url('sebastian-dugudae-Qsfbl-9YzIQ-unsplash.jpg');
+	background:
+		linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('sebastian-dugudae-Qsfbl-9YzIQ-unsplash.jpg');
 	background-size: cover;
 	background-position: center;
 	display: flex;
@@ -231,12 +235,38 @@ form {
 	gap: 1rem;
 }
 
+.form-field {
+	position: relative;
+	margin-bottom: 0.6rem;
+}
+
+.form-field.success .form-label {
+	color: var(--success);
+}
+
+.form-field.success .form-input {
+	border-color: var(--success);
+}
+
+.form-field.error .form-label {
+	color: var(--error);
+}
+
+.form-field.error .form-input {
+	border-color: var(--error);
+}
+
+.form-field.error .error-message {
+	color: var(--error);
+	visibility: visible;
+}
+
 .form-label {
 	font-size: 0.7rem;
 	color: var(--text-secondary);
 	text-transform: uppercase;
 	letter-spacing: 0.08em;
-	display: block;
+	display: inline-block;
 	margin-bottom: 0.2rem;
 }
 
@@ -256,6 +286,7 @@ form {
 }
 
 .form-input {
+	display: block;
 	background: transparent;
 	border: none;
 	border-bottom: 1px solid var(--border);
@@ -266,6 +297,16 @@ form {
 	margin-bottom: 0.5rem;
 	outline: none;
 	transition: 0.2s ease;
+}
+
+.error-message {
+	font-size: 0.7rem;
+	font-family: inherit;
+	color: var(--error);
+	position: absolute;
+	bottom: -15px;
+	left: 0;
+	visibility: hidden;
 }
 
 .form-input:focus {

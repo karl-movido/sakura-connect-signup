@@ -4,6 +4,7 @@
 		<meta charset="UTF-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 		<link rel="stylesheet" href="style.css" />
+
 		<title>Sign Up - Sakura Connect</title>
 	</head>
 	<body>
@@ -31,7 +32,7 @@
 								<h2 class="form-header-title">Welcome back.</h2>
 								<p class="form-header-sub">Continue your journey and reconnect with the community.</p>
 							</div>
-							<form method="POST" class=form-login">
+							<form method="POST" class="form-login" id="form-login">
 								<div class="social-row">
 									<button class="social-btn">
 										<svg
@@ -291,7 +292,11 @@
 										Microsoft
 									</button>
 								</div>
-								<div class="divider"><div class="divider-line"></div><span class="divider-text">or with email</span><div class="divider-line"></div></div>
+								<div class="divider">
+									<div class="divider-line"></div>
+									<span class="divider-text">or with email</span>
+									<div class="divider-line"></div>
+								</div>
 								<div class="form-field">
 									<label for="email" class="form-label">Email</label>
 									<input
@@ -300,26 +305,23 @@
 										name="email"
 										class="form-input"
 										placeholder="you@example.com"
-										required
 										autocomplete="email"
 									/>
+									<span class="error-message">Error message</span>
 								</div>
 								<div class="form-field">
 									<div class="form-label-row">
 										<label for="password" class="form-label">Password</label>
 										<a href="#" class="label-link">Forgot password?</a>
 									</div>
-									<input
-										type="password"
-										id="password"
-										name="password"
-										class="form-input"
-										placeholder="Your password"
-										required
-									/>
+									<input type="password" id="password" name="password" class="form-input" placeholder="Your password" />
+
+									<span class="error-message"></span>
 								</div>
 								<button type="submit" class="btn-primary">Sign In <span>&rightarrow;</span></button>
-								<p class="form-footer">New here? <a href="" class="label-link">Create an account &rightarrow;</a></p>
+								<p class="form-footer">
+									New here? <a href="#" class="label-link" data-tab="register">Create an account &rightarrow;</a>
+								</p>
 							</form>
 						</div>
 						<div class="form-view" data-view="register">
@@ -327,7 +329,7 @@
 								<h2 class="form-header-title">Begin.</h2>
 								<p class="form-header-sub">Join a community inspired by Japanese culture, language, and traditions.</p>
 							</div>
-							<form method="POST" class="form-register">
+							<form method="POST" class="form-register" id="form-register">
 								<div class="social-row">
 									<button class="social-btn">
 										<svg
@@ -587,29 +589,37 @@
 										Microsoft
 									</button>
 								</div>
-								<div class="divider"><div class="divider-line"></div><span class="divider-text">or fill in your details</span><div class="divider-line"></div></div>
+								<div class="divider">
+									<div class="divider-line"></div>
+									<span class="divider-text">or fill in your details</span>
+									<div class="divider-line"></div>
+								</div>
 								<div class="form-row">
 									<div class="form-field">
-										<label for="first_name" class="form-label">First Name</label>
+										<label for="first-name" class="form-label">First Name</label>
 										<input
 											type="text"
 											class="form-input"
-											id="first_name"
+											name="first-name"
+											id="first-name"
 											placeholder="Haruto"
-											required
 											autocomplete="given-name"
 										/>
+
+										<span class="error-message"></span>
 									</div>
 									<div class="form-field">
-										<label for="last_name" class="form-label">Last Name</label>
+										<label for="last-name" class="form-label">Last Name</label>
 										<input
 											type="text"
 											class="form-input"
-											id="last_name"
+											name="last-name"
+											id="last-name"
 											placeholder="Haruto"
-											required
 											autocomplete="family-name"
 										/>
+
+										<span class="error-message"></span>
 									</div>
 								</div>
 								<div class="form-field">
@@ -620,21 +630,23 @@
 										name="email"
 										class="form-input"
 										placeholder="you@example.com"
-										required
 										autocomplete="email"
 									/>
+
+									<span class="error-message"></span>
 								</div>
 								<div class="form-field">
-									<label for="phone_number" class="form-label">Phone Number</label>
+									<label for="phone-number" class="form-label">Phone Number</label>
 									<input
 										type="tel"
-										id="phone_number"
-										name="phone_number"
+										id="phone-number"
+										name="phone-number"
 										class="form-input"
 										placeholder="+63 917 123 4567"
-										required
 										autocomplete="tel"
 									/>
+
+									<span class="error-message"></span>
 								</div>
 								<div class="form-row">
 									<div class="form-field">
@@ -645,21 +657,23 @@
 											name="password"
 											class="form-input"
 											placeholder="Enter your password"
-											required
 											autocomplete="new-password"
 										/>
+
+										<span class="error-message"></span>
 									</div>
 									<div class="form-field">
-										<label for="confirm_password" class="form-label">Confirm Password</label>
+										<label for="confirm-password" class="form-label">Confirm Password</label>
 										<input
 											type="password"
-											id="confirm_password"
-											name="confirm_password"
+											id="confirm-password"
+											name="confirm-password"
 											class="form-input"
 											placeholder="Confirm your password"
-											required
 											autocomplete="new-password"
 										/>
+
+										<span class="error-message"></span>
 									</div>
 								</div>
 								<div class="form-field">
@@ -669,7 +683,9 @@
 									>
 								</div>
 								<button type="submit" class="btn-primary">Create Account &rightarrow;</button>
-								<p class="form-footer">Already have an account? <a href="" class="label-link">Sign in &rightarrow;</a></p>
+								<p class="form-footer">
+									Already have an account? <a href="" class="label-link">Sign in &rightarrow;</a>
+								</p>
 							</form>
 						</div>
 					</div>
